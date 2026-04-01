@@ -1,0 +1,88 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="project://database/Assets/UI/Styles/Menu.uss" />
+    <ui:Style src="project://database/Assets/Resources/UI/Styles/Settings.uss" />
+    <ui:VisualElement class="settings-root">
+        <ui:VisualElement name="settings-background" class="menu-background" />
+        <ui:VisualElement class="menu-overlay" />
+        <ui:VisualElement class="settings-panel">
+            <ui:Label class="settings-title" text="Settings" />
+            <ui:VisualElement class="settings-tabs">
+                <ui:Button name="settings-tab-graphics" class="settings-tab-button settings-tab-button--active" text="Graphics" />
+                <ui:Button name="settings-tab-audio" class="settings-tab-button" text="Audio" />
+                <ui:Button name="settings-tab-controls" class="settings-tab-button" text="Controls" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="graphics-tab-content" class="settings-tab-content">
+                <ui:VisualElement class="settings-row">
+                    <ui:Label class="settings-label" text="Resolution" />
+                    <ui:DropdownField name="graphics-resolution-dropdown" class="settings-dropdown" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row">
+                    <ui:Label class="settings-label" text="Fullscreen Mode" />
+                    <ui:DropdownField name="graphics-fullscreen-dropdown" class="settings-dropdown" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row">
+                    <ui:Label class="settings-label" text="Graphics Quality" />
+                    <ui:DropdownField name="graphics-quality-dropdown" class="settings-dropdown" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row">
+                    <ui:Label class="settings-label" text="Target FPS" />
+                    <ui:DropdownField name="graphics-fps-dropdown" class="settings-dropdown" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row">
+                    <ui:Label class="settings-label" text="Vertical Sync" />
+                    <ui:Toggle name="graphics-vsync-toggle" class="settings-toggle" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="audio-tab-content" class="settings-tab-content">
+                <ui:VisualElement class="settings-row">
+                    <ui:Label class="settings-label" text="Microphone Device" />
+                    <ui:DropdownField name="audio-input-device-dropdown" class="settings-dropdown" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row">
+                    <ui:Label class="settings-label" text="Noise Suppression" />
+                    <ui:Toggle name="audio-noise-suppression-toggle" class="settings-toggle" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row slider-row">
+                    <ui:Label class="settings-label" text="Master" />
+                    <ui:Slider name="audio-master-slider" class="settings-slider" low-value="0" high-value="1" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row slider-row">
+                    <ui:Label class="settings-label" text="Music" />
+                    <ui:Slider name="audio-music-slider" class="settings-slider" low-value="0" high-value="1" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row slider-row">
+                    <ui:Label class="settings-label" text="Effects" />
+                    <ui:Slider name="audio-effects-slider" class="settings-slider" low-value="0" high-value="1" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row slider-row">
+                    <ui:Label class="settings-label" text="Ambient" />
+                    <ui:Slider name="audio-ambient-slider" class="settings-slider" low-value="0" high-value="1" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row slider-row">
+                    <ui:Label class="settings-label" text="Voice" />
+                    <ui:Slider name="audio-voice-slider" class="settings-slider" low-value="0" high-value="1" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-row slider-row">
+                    <ui:Label class="settings-label" text="UI" />
+                    <ui:Slider name="audio-ui-slider" class="settings-slider" low-value="0" high-value="1" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="controls-tab-content" class="settings-tab-content" style="display: none;">
+                <ui:VisualElement class="settings-row slider-row">
+                    <ui:Label class="settings-label" text="Mouse Sensitivity" />
+                    <ui:Slider name="controls-mouse-sensitivity-slider" class="settings-slider" low-value="0.1" high-value="3" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="settings-actions">
+                <ui:Button name="graphics-apply-button" class="menu-button subtle settings-action-button" text="Apply Graphics" />
+                <ui:Button name="audio-reset-button" class="menu-button subtle settings-action-button" text="Reset to Default" style="display: none;" />
+                <ui:Button name="controls-reset-button" class="menu-button subtle settings-action-button" text="Reset to Default" style="display: none;" />
+                <ui:Button name="settings-back-button" class="menu-button subtle settings-action-button" text="Back" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

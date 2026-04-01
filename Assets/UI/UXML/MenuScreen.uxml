@@ -1,0 +1,30 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="project://database/Assets/UI/Styles/Menu.uss" />
+    <ui:VisualElement class="menu-root">
+        <ui:VisualElement name="menu-background" class="menu-background" />
+        <ui:VisualElement class="menu-overlay" />
+        <ui:VisualElement class="menu-top-right">
+            <ui:Label name="online-label" class="menu-online-label" text="Online: --" />
+            <ui:VisualElement class="menu-nickname-row">
+                <ui:Label name="nickname-label" class="menu-nickname-label" text="Nickname: Player" />
+                <ui:Button name="nickname-edit-button" class="menu-nickname-edit-button" text="Edit" />
+            </ui:VisualElement>
+            <ui:VisualElement name="nickname-edit-panel" class="menu-nickname-edit-panel">
+                <ui:TextField name="nickname-input" class="menu-nickname-input" value="" />
+                <ui:VisualElement class="menu-nickname-actions">
+                    <ui:Button name="nickname-save-button" class="menu-nickname-action-button" text="Save" />
+                    <ui:Button name="nickname-cancel-button" class="menu-nickname-action-button subtle" text="Cancel" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="menu-panel">
+            <ui:Label class="menu-title" text="MIMESIS" />
+            <ui:VisualElement class="menu-accent" />
+            <ui:Label class="menu-subtitle" text="Observe. Doubt. Survive." />
+            <ui:Button name="start-button" class="menu-button primary" text="Start Game" />
+            <ui:Button name="join-button" class="menu-button" text="Join Game" />
+            <ui:Button name="settings-button" class="menu-button" text="Settings" />
+            <ui:Button name="exit-button" class="menu-button subtle" text="Exit" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

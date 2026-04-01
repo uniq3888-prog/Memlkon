@@ -1,0 +1,283 @@
+:root {
+    --bg: rgb(5, 5, 5);
+    --panel-bg: rgba(10, 10, 12, 0.85);
+    --panel-border: rgba(138, 3, 3, 0.3);
+    --accent: rgb(138, 3, 3);
+    --accent-hover: rgb(180, 10, 10);
+    --text-primary: rgb(210, 210, 210);
+    --text-muted: rgba(180, 180, 180, 0.6);
+    --text-glow: rgba(138, 3, 3, 0.8);
+}
+
+/* Base layout */
+.menu-root {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    width: 100%; height: 100%;
+    background-color: var(--bg);
+    flex-direction: column;
+}
+
+.menu-background {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    background-image: url('project://database/Assets/UI/Textures/menu_bg_horror.jpg');
+    -unity-background-scale-mode: scale-and-crop;
+    opacity: 0.8;
+}
+
+.menu-overlay {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Top Right Section */
+.menu-top-right {
+    position: absolute;
+    right: 40px;
+    top: 40px;
+    align-items: flex-end;
+}
+
+.menu-online-label {
+    color: var(--text-muted);
+    font-size: 14px;
+    letter-spacing: 2px;
+    
+    margin-bottom: 10px;
+}
+
+.menu-nickname-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.menu-nickname-label {
+    color: var(--text-primary);
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin-right: 15px;
+}
+
+.menu-nickname-edit-button {
+    background-color: transparent;
+    border-width: 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    letter-spacing: 2px;
+    
+    transition-duration: 0.3s;
+}
+.menu-nickname-edit-button:hover {
+    color: var(--accent);
+    text-shadow: 0 0 5px var(--text-glow);
+}
+
+.menu-nickname-edit-panel {
+    display: none;
+    margin-top: 10px;
+    padding: 15px;
+    background-color: var(--panel-bg);
+    border-left-width: 2px;
+    border-left-color: var(--accent);
+}
+
+.menu-nickname-input {
+    height: 35px;
+    margin-bottom: 10px;
+}
+.menu-nickname-input > .unity-text-field__input {
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    font-size: 14px;
+    border-width: 0;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--text-muted);
+}
+
+.menu-nickname-actions {
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.menu-nickname-action-button {
+    background-color: transparent;
+    border-width: 1px;
+    border-color: var(--text-muted);
+    color: var(--text-muted);
+    padding: 8px 15px;
+    margin-left: 10px;
+    transition-duration: 0.3s;
+}
+.menu-nickname-action-button:hover {
+    background-color: var(--accent);
+    color: white;
+    border-color: var(--accent);
+}
+
+/* Main Panel Left */
+.menu-panel {
+    position: absolute;
+    left: 8%;
+    top: 25%;
+    width: 450px;
+    padding-left: 30px;
+    border-left-width: 3px;
+    border-left-color: var(--accent);
+    background-color: transparent;
+}
+
+.menu-title {
+    font-size: 72px;
+    color: rgb(240, 240, 240);
+    -unity-font-style: bold;
+    letter-spacing: 12px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.menu-accent {
+    height: 1px;
+    width: 200px;
+    background-color: var(--accent);
+    margin-top: 10px;
+    margin-bottom: 10px;
+    opacity: 0.5;
+}
+
+.menu-subtitle {
+    font-size: 16px;
+    color: var(--text-muted);
+    letter-spacing: 6px;
+    
+    margin-bottom: 50px;
+}
+
+/* Main Buttons */
+.menu-button {
+    height: 50px;
+    margin-top: 15px;
+    background-color: transparent;
+    border-width: 0;
+    color: var(--text-muted);
+    font-size: 20px;
+    letter-spacing: 4px;
+    
+    -unity-text-align: middle-left;
+    padding-left: 20px;
+    transition-duration: 0.4s;
+    transition-property: padding-left, color, text-shadow;
+    transform-origin: left;
+}
+
+.menu-button:hover {
+    color: white;
+    padding-left: 40px;
+    text-shadow: 0 0 8px var(--text-glow);
+}
+
+.menu-button.primary {
+    color: var(--text-primary);
+}
+.menu-button.primary:hover {
+    color: var(--accent);
+    text-shadow: 0 0 15px var(--text-glow);
+}
+
+.menu-button.subtle {
+    font-size: 16px;
+    opacity: 0.6;
+    margin-top: 30px;
+}
+.menu-button.subtle:hover {
+    opacity: 1;
+}
+
+/* Join Root / Join Screen */
+.join-root {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    align-items: center; justify-content: center;
+}
+
+.join-backdrop {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    background-color: rgba(5, 5, 5, 0.95);
+}
+
+.join-panel {
+    width: 450px;
+    padding: 40px;
+    background-color: var(--panel-bg);
+    border-top-width: 2px;
+    border-top-color: var(--accent);
+    border-bottom-width: 2px;
+    border-bottom-color: var(--accent);
+}
+
+.join-title {
+    font-size: 24px;
+    color: white;
+    letter-spacing: 4px;
+    
+    -unity-text-align: middle-center;
+    margin-bottom: 30px;
+}
+
+.join-input {
+    height: 45px;
+    margin-bottom: 30px;
+}
+.join-input > .unity-text-field__label {
+    color: var(--text-muted);
+    font-size: 14px;
+    letter-spacing: 2px;
+    
+    width: 120px;
+}
+.join-input > .unity-text-field__input {
+    background-color: rgba(0,0,0,0.7);
+    color: white;
+    border-width: 1px;
+    border-color: rgba(255,255,255,0.1);
+    font-size: 18px;
+    letter-spacing: 3px;
+    -unity-text-align: middle-center;
+    transition-duration: 0.3s;
+}
+.join-input > .unity-text-field__input:focus {
+    border-color: var(--accent);
+}
+
+.join-actions {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.join-button {
+    flex-grow: 1;
+    height: 45px;
+    background-color: transparent;
+    border-width: 1px;
+    border-color: var(--text-muted);
+    color: var(--text-muted);
+    font-size: 16px;
+    letter-spacing: 3px;
+    
+    transition-duration: 0.3s;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.join-button:hover {
+    background-color: rgba(255,255,255,0.1);
+    color: white;
+    border-color: white;
+}
+
+.join-button.primary {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+.join-button.primary:hover {
+    background-color: var(--accent);
+    color: white;
+}

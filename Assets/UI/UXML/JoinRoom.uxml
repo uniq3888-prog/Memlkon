@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="project://database/Assets/UI/Styles/Menu.uss" />
+    <ui:VisualElement class="join-root">
+        <ui:VisualElement class="join-backdrop" />
+        <ui:VisualElement class="join-panel">
+            <ui:Label class="join-title" text="Join Room" />
+            <ui:TextField name="room-code-field" class="join-input" label="Room Code" />
+            <ui:VisualElement class="join-actions">
+                <ui:Button name="join-confirm-button" class="join-button primary" text="Join" />
+                <ui:Button name="join-back-button" class="join-button" text="Back" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

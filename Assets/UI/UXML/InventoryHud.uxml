@@ -1,0 +1,66 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="project://database/Assets/UI/Styles/InventoryHud.uss" />
+    <ui:VisualElement class="inventory-root">
+        <ui:VisualElement class="target-panel">
+            <ui:Label name="target-label" class="target-label" text="Target: 0$ / 0$" />
+        </ui:VisualElement>
+        <ui:VisualElement class="health-panel">
+            <ui:Label name="health-label" class="health-label" text="HP 100 / 100" />
+            <ui:VisualElement class="health-bar">
+                <ui:VisualElement name="health-fill" class="health-fill" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="loot-hover-panel">
+            <ui:Label name="loot-hover-name" class="loot-hover-name" text="" />
+            <ui:Label name="loot-hover-value" class="loot-hover-value" text="" />
+            <ui:Label name="loot-hover-hint" class="loot-hover-hint" text="" />
+        </ui:VisualElement>
+        <ui:VisualElement class="inventory-panel">
+            <ui:VisualElement name="inventory-slot-0" class="inventory-slot inventory-slot--active">
+                <ui:VisualElement name="inventory-slot-icon-0" class="inventory-slot-icon" />
+                <ui:Label class="inventory-slot-key" text="1" />
+            </ui:VisualElement>
+            <ui:VisualElement name="inventory-slot-1" class="inventory-slot">
+                <ui:VisualElement name="inventory-slot-icon-1" class="inventory-slot-icon" />
+                <ui:Label class="inventory-slot-key" text="2" />
+            </ui:VisualElement>
+            <ui:VisualElement name="inventory-slot-2" class="inventory-slot">
+                <ui:VisualElement name="inventory-slot-icon-2" class="inventory-slot-icon" />
+                <ui:Label class="inventory-slot-key" text="3" />
+            </ui:VisualElement>
+            <ui:VisualElement name="inventory-slot-3" class="inventory-slot">
+                <ui:VisualElement name="inventory-slot-icon-3" class="inventory-slot-icon" />
+                <ui:Label class="inventory-slot-key" text="4" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="damage-vignette" class="damage-vignette" />
+        <ui:VisualElement name="death-overlay" class="death-overlay">
+            <ui:VisualElement name="spectator-overlay" class="spectator-overlay">
+                <ui:Label name="spectator-title" class="spectator-title" text="YOU ARE DEAD" />
+            </ui:VisualElement>
+            <ui:VisualElement name="spectator-target-panel" class="spectator-target-panel">
+                <ui:Label name="spectator-target-label" class="spectator-target-label" text="Spectating: --" />
+            </ui:VisualElement>
+            <ui:VisualElement name="all-dead-overlay" class="all-dead-overlay">
+                <ui:Label name="all-dead-title" class="all-dead-title" text="ALL PLAYERS ARE DEAD" />
+                <ui:Label name="all-dead-countdown" class="all-dead-countdown" text="Returning to main menu in 10 seconds" />
+                <ui:Button name="all-dead-exit-button" class="all-dead-exit-button" text="Exit to Menu" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="victory-overlay" class="victory-overlay">
+            <ui:Label name="victory-title" class="victory-title" text="VICTORY" />
+            <ui:VisualElement class="victory-table">
+                <ui:VisualElement class="victory-table-row victory-table-row--header">
+                    <ui:Label class="victory-cell victory-cell--player" text="Player" />
+                    <ui:Label class="victory-cell victory-cell--money" text="Money" />
+                    <ui:Label class="victory-cell victory-cell--items" text="Items" />
+                    <ui:Label class="victory-cell victory-cell--kills" text="Kills" />
+                    <ui:Label class="victory-cell victory-cell--status" text="Status" />
+                </ui:VisualElement>
+                <ui:VisualElement name="victory-table-body" class="victory-table-body" />
+            </ui:VisualElement>
+            <ui:Label name="victory-countdown" class="victory-countdown" text="Exit to main menu in 60 seconds..." />
+            <ui:Button name="victory-exit-button" class="victory-exit-button" text="Exit to Menu" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

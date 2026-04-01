@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="project://database/Assets/UI/Styles/GameLoading.uss" />
+    <ui:VisualElement class="game-loading-root">
+        <ui:VisualElement class="game-loading-panel">
+            <ui:Label class="game-loading-title" text="Loading..." />
+            <ui:Label class="game-loading-status" text="" />
+            <ui:VisualElement class="game-loading-spinner" />
+            <ui:Button class="game-loading-cancel" text="Exit to Menu" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

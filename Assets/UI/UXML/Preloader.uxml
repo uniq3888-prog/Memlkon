@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="project://database/Assets/UI/Styles/Preloader.uss" />
+    <ui:VisualElement class="preloader-root">
+        <ui:VisualElement class="preloader-panel">
+            <ui:Label class="preloader-title" text="MIMESIS" />
+            <ui:VisualElement name="spinner" class="spinner" />
+            <ui:Label name="status-label" class="preloader-status" text="Loading..." />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
