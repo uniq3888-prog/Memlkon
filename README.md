@@ -93,8 +93,13 @@ All UI is built with **UI Toolkit (UI Elements)**. Architecture follows MVC:
 - `ScreenManager` handles screen show/hide lifecycle
 
 ## Screenshots
+<img width="2560" height="1440" alt="vlcsnap-2026-04-02-00h46m10s504" src="https://github.com/user-attachments/assets/93cbcd5d-d134-4176-9052-3425f19de4d1" />
+<img width="2560" height="1440" alt="vlcsnap-2026-04-02-00h46m41s724" src="https://github.com/user-attachments/assets/908f4784-ca74-47a1-9fe2-3e20fad958cd" />
+<img width="2560" height="1440" alt="vlcsnap-2026-04-02-00h43m00s717" src="https://github.com/user-attachments/assets/bdfccf2e-3f41-43c1-a49c-0b9c584f0e00" />
+<img width="2560" height="1440" alt="vlcsnap-2026-04-02-00h44m15s363" src="https://github.com/user-attachments/assets/e552cadb-4293-493a-a34e-6300069bc727" />
+<img width="2560" height="1440" alt="vlcsnap-2026-04-02-00h44m47s399" src="https://github.com/user-attachments/assets/0d3f2562-717c-4a00-9798-807a0f3fc538" />
+<img width="2560" height="1440" alt="vlcsnap-2026-04-02-00h45m30s894" src="https://github.com/user-attachments/assets/83eac0ac-6782-43d8-a763-bdfb1c9847a3" />
 
-*(Add screenshots here)*
 
 ## Used Assets
 
